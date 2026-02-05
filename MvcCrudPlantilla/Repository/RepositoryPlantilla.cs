@@ -10,7 +10,6 @@ namespace MvcCrudPlantilla.Repository;
 // AS
 // if((select COUNT(*) from plantilla where EMPLEADO_NO=@empleado_no)>0)
 // begin
-// 			
 //     update plantilla set HOSPITAL_COD=@hosp_cod,SALA_COD=@sala_cod,APELLIDO=@apellido,FUNCION=@funcion,T=@turno,SALARIO=@salario where EMPLEADO_NO=@empleado_no;
 // end
 // else

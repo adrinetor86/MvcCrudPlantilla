@@ -38,7 +38,6 @@ public class PlantillaController : Controller
     public async Task<IActionResult> Update(int hospital_Cod,int sala_Cod,int empleado_no,
         string apellido,string funcion,string turno,int salario)
     {
-
         await repo.UpdatePlantillaAsync(hospital_Cod, sala_Cod, empleado_no, apellido, funcion, turno, salario);
         
         return RedirectToAction("Index");
@@ -54,7 +53,6 @@ public class PlantillaController : Controller
     public async Task<IActionResult> Insert(int hospital_Cod,int sala_Cod,int empleado_no,
         string apellido,string funcion,string turno,int salario)
     {
-
         await repo.InsertPlantillaAsync(hospital_Cod, sala_Cod, empleado_no, apellido, funcion, turno, salario);
         
         return RedirectToAction("Index");
